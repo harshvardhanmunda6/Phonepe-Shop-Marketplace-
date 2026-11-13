@@ -2,6 +2,13 @@
 
 **PRD | Author:** Harshvardhan Munda | **Version:** Draft v1 | **Date:** 28 October 2026
 
+## Problem Statement 
+<img width="1782" height="939" alt="Screenshot_20261113-182316" src="https://github.com/user-attachments/assets/c77aa77f-031a-4045-b8bc-82d7fba6ff2d" />
+
+## Prototype 
+<img width="7472" height="2073" alt="PhonePe-Shop-flow-strip" src="https://github.com/user-attachments/assets/7e434b7f-decf-410f-9e94-d7186749efb7" />
+
+
 ## 1. Executive Summary
 PhonePe Shop is a proposed in-app marketplace for Electronics and Beauty & Personal Care, leveraging PhonePe's payments ecosystem to simplify product discovery, comparison, and checkout.
 
